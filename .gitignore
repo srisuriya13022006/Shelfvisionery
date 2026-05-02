@@ -1,0 +1,28 @@
+# ── ENV folders anywhere ──
+env/
+venv/
+*/env/
+*/venv/
+
+# ── Python cache anywhere ──
+__pycache__/
+*/__pycache__/
+
+# ── Node ──
+node_modules/
+*/node_modules/
+
+# ── Environment files ──
+.env
+.env.*
+
+# ── Python compiled files ──
+*.pyc
+*.pyo
+
+# ── Logs ──
+*.log
+
+# ── OS junk ──
+.DS_Store
+Thumbs.db
